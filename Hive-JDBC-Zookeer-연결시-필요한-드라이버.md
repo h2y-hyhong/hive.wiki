@@ -1,0 +1,15 @@
+commons-lang-2.6.jar
+curator-client-2.12.0.jar
+curator-framework-2.12.0.jar
+guava-27.0-jre.jar
+hive-common-3.1.0.jar
+hive-jdbc-3.1.0.jar
+hive-serde-3.1.0.jar
+hive-service-3.1.0.jar
+hive-service-rpc-3.1.0.jar
+httpclient-4.5.2.jar
+httpcore-4.4.4.jar
+libthrift-0.9.3.jar
+slf4j-api-1.7.10.jar
+slf4j-log4j12-1.6.1.jar
+zookeeper-3.4.6.jar
